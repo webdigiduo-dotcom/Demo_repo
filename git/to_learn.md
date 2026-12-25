@@ -29,3 +29,6 @@ git push	Upload commits
 git push -u origin main	Push and set upstream
 git push origin branch-name	Push a specific branch
 git push --delete origin branch-name	Delete remote branch
+
+
+Remote & Local should be in syc always
